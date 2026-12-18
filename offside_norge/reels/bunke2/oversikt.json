@@ -1,23 +1,5 @@
 [
  {
-  "id": "r001",
-  "palett": "kveld",
-  "tekst": "Romjula for en fotballsupporter:\n26.12: Tre kamper\n27.12: To kamper\n\n28.12: «Hva er det for dag i dag?»",
-  "bildetekst": "Hvor mange kamper ser du i romjula? 👇\n\n#fotballhumor #norskfotball #supporterliv #fotball"
- },
- {
-  "id": "r002",
-  "palett": "gress",
-  "tekst": "Tagg han i gjengen som har snakket om «neste sesong» siden august.",
-  "bildetekst": "Alle har en sånn kompis. Tagg ham 👇\n\n#fotballhumor #norskfotball #supporterliv #fotball"
- },
- {
-  "id": "r003",
-  "palett": "kritt",
-  "tekst": "Overgangsvinduet åpner.\n\nSupporterne: «Vi må hente en spiss.»\nKlubben: «Vi har hentet en 17-åring på lån.»",
-  "bildetekst": "Hva trenger laget ditt mest i januar? 👇\n\n#fotballhumor #norskfotball #supporterliv #fotball"
- },
- {
   "id": "r004",
   "palett": "kveld",
   "tekst": "Julebordet: Alle snakker om jobb.\n\nJeg: Venter på at noen nevner fotball, så jeg endelig kan si noe.",
@@ -30,46 +12,10 @@
   "bildetekst": "Hva står på din ønskeliste til klubben? 👇\n\n#fotballhumor #norskfotball #supporterliv #fotball"
  },
  {
-  "id": "r006",
+  "id": "r002",
   "palett": "kritt",
-  "tekst": "Tagg en som har sett flere kamper i år enn han har vært på trening.",
-  "bildetekst": "Vi vet alle hvem det er 👇\n\n#fotballhumor #norskfotball #supporterliv #fotball"
- },
- {
-  "id": "r007",
-  "palett": "kveld",
-  "tekst": "Januar uten fotball i Norge:\nUke 1: Fint med en pause\nUke 2: Ser treningskamper\n\nUke 3: Leser tabellen fra i fjor",
-  "bildetekst": "Hvordan overlever du vinterpausen? 👇\n\n#fotballhumor #norskfotball #supporterliv #fotball"
- },
- {
-  "id": "r008",
-  "palett": "gress",
-  "tekst": "Nyttårsforsett: Bli mindre engasjert i fotball.\n\n2. januar, 15.59: Sitter klar foran TV-en med skjerf.",
-  "bildetekst": "Hvor lenge holder ditt nyttårsforsett? 👇\n\n#fotballhumor #norskfotball #supporterliv #fotball"
- },
- {
-  "id": "r009",
-  "palett": "kritt",
-  "tekst": "Nordmenn i juli: Fotballeksperter.\n\nNordmenn i januar: Eksperter på smøring, standskyting og hvorfor svenskene alltid har feil ski.",
-  "bildetekst": "Hvilken sport er du ekspert på i januar? 👇\n\n#langrenn #skiskyting #sporthumor #vintersport"
- },
- {
-  "id": "r010",
-  "palett": "kveld",
-  "tekst": "Han som sier «jeg ser bare de store kampene» har varsler fra fire ligaer på telefonen.",
-  "bildetekst": "Tagg han som sier dette 👇\n\n#fotballhumor #norskfotball #supporterliv #fotball"
- },
- {
-  "id": "r011",
-  "palett": "gress",
-  "tekst": "Mamma: «Hvem spiller?»\nMeg: «Brentford mot Wolves.»\nMamma: «Er det viktig?»\nMeg: «Nei.»\n\nOgså meg: Ser hele kampen.",
-  "bildetekst": "Hvilken helt uviktig kamp så du sist? 👇\n\n#fotballhumor #norskfotball #supporterliv #fotball"
- },
- {
-  "id": "r012",
-  "palett": "kritt",
-  "tekst": "Supporterens ordbok:\n«Overgangsrykte» = noe en fetter av en vaktmester har hørt\n\n«Ny giv» = samme trener, ny jakke",
-  "bildetekst": "Hva mangler i ordboka? 👇\n\n#fotballhumor #norskfotball #supporterliv #fotball"
+  "tekst": "Tagg han i gjengen som har snakket om «neste sesong» siden august.",
+  "bildetekst": "Alle har en sånn kompis. Tagg ham 👇\n\n#fotballhumor #norskfotball #supporterliv #fotball"
  },
  {
   "id": "r013",
@@ -78,16 +24,70 @@
   "bildetekst": "Ribbe eller pinnekjøtt foran kampen? 👇\n\n#fotballhumor #norskfotball #supporterliv #fotball"
  },
  {
-  "id": "r014",
+  "id": "r006",
   "palett": "gress",
+  "tekst": "Tagg en som har sett flere kamper i år enn han har vært på trening.",
+  "bildetekst": "Vi vet alle hvem det er 👇\n\n#fotballhumor #norskfotball #supporterliv #fotball"
+ },
+ {
+  "id": "r010",
+  "palett": "kritt",
+  "tekst": "Han som sier «jeg ser bare de store kampene» har varsler fra fire ligaer på telefonen.",
+  "bildetekst": "Tagg han som sier dette 👇\n\n#fotballhumor #norskfotball #supporterliv #fotball"
+ },
+ {
+  "id": "r001",
+  "palett": "kveld",
+  "tekst": "Romjula for en fotballsupporter:\n26.12: Tre kamper\n27.12: To kamper\n\n28.12: «Hva er det for dag i dag?»",
+  "bildetekst": "Hvor mange kamper ser du i romjula? 👇\n\n#fotballhumor #norskfotball #supporterliv #fotball"
+ },
+ {
+  "id": "r011",
+  "palett": "gress",
+  "tekst": "Mamma: «Hvem spiller?»\nMeg: «Brentford mot Wolves.»\nMamma: «Er det viktig?»\nMeg: «Nei.»\n\nOgså meg: Ser hele kampen.",
+  "bildetekst": "Hvilken helt uviktig kamp så du sist? 👇\n\n#fotballhumor #norskfotball #supporterliv #fotball"
+ },
+ {
+  "id": "r009",
+  "palett": "kritt",
+  "tekst": "Nordmenn i juli: Fotballeksperter.\n\nNordmenn i januar: Eksperter på smøring, standskyting og hvorfor svenskene alltid har feil ski.",
+  "bildetekst": "Hvilken sport er du ekspert på i januar? 👇\n\n#langrenn #skiskyting #sporthumor #vintersport"
+ },
+ {
+  "id": "r012",
+  "palett": "kveld",
+  "tekst": "Supporterens ordbok:\n«Overgangsrykte» = noe en fetter av en vaktmester har hørt\n\n«Ny giv» = samme trener, ny jakke",
+  "bildetekst": "Hva mangler i ordboka? 👇\n\n#fotballhumor #norskfotball #supporterliv #fotball"
+ },
+ {
+  "id": "r015",
+  "palett": "gress",
+  "tekst": "Fantasy-laget mitt i august: «Dette blir året.»\n\nI desember: Ligger bak kollegaen som valgte spillere etter draktfarge.",
+  "bildetekst": "Hvordan går det med fantasy-laget ditt? 👇\n\n#fotballhumor #norskfotball #supporterliv #fotball"
+ },
+ {
+  "id": "r008",
+  "palett": "kritt",
+  "tekst": "Nyttårsforsett: Bli mindre engasjert i fotball.\n\n2. januar, 15.59: Sitter klar foran TV-en med skjerf.",
+  "bildetekst": "Hvor lenge holder ditt nyttårsforsett? 👇\n\n#fotballhumor #norskfotball #supporterliv #fotball"
+ },
+ {
+  "id": "r014",
+  "palett": "kveld",
   "tekst": "Tagg den i gjengen som vet hva hver eneste spiller koster, men ikke hva melk koster.",
   "bildetekst": "Tagg ham 👇\n\n#fotballhumor #norskfotball #supporterliv #fotball"
  },
  {
-  "id": "r015",
+  "id": "r003",
+  "palett": "gress",
+  "tekst": "Overgangsvinduet åpner.\n\nSupporterne: «Vi må hente en spiss.»\nKlubben: «Vi har hentet en 17-åring på lån.»",
+  "bildetekst": "Hva trenger laget ditt mest i januar? 👇\n\n#fotballhumor #norskfotball #supporterliv #fotball"
+ },
+ {
+  "id": "r007",
   "palett": "kritt",
-  "tekst": "Fantasy-laget mitt i august: «Dette blir året.»\n\nI desember: Ligger bak kollegaen som valgte spillere etter draktfarge.",
-  "bildetekst": "Hvordan går det med fantasy-laget ditt? 👇\n\n#fotballhumor #norskfotball #supporterliv #fotball"
+  "tekst": "Januar uten fotball i Norge:\nUke 1: Fint med en pause\nUke 2: Ser treningskamper\n\nUke 3: Leser tabellen fra i fjor",
+  "bildetekst": "Hvordan overlever du vinterpausen? 👇\n\n#fotballhumor #norskfotball #supporterliv #fotball"
  },
  {
   "id": "r016",
