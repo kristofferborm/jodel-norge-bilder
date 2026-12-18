@@ -70,7 +70,7 @@ def render(p, out):
     for i, (_, _, words) in enumerate(layers):
         starts.append(t)
         t += max(0.45, 0.19 * words) if i < len(layers) - 1 else 0
-    total = starts[-1] + FADE + 2.4
+    total = max(4.0, starts[-1] + FADE + 2.4)   # Instagram krever minst 3 s
     nframes = int(total * FPS)
 
     path = os.path.join(out, p["id"] + ".mp4")
