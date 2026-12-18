@@ -16,7 +16,7 @@ W, H = 1080, 1920
 MARGIN = 96
 FPS = 30
 TOP_SAFE, BOTTOM_SAFE = 300, 1560   # unngå Instagram-UI øverst/nederst
-FADE = 0.35                          # sek per inntoning
+FADE = 0.22                          # sek per inntoning
 SLIDE = 28                           # piksler oppgli
 
 
@@ -65,12 +65,12 @@ def render(p, out):
     d.text((MARGIN, TOP_SAFE - 90), g.HANDLE, font=hf, fill=fg)
     layers, bar_y = tekstlag(p["tekst"], fg, ac)
 
-    # Tidslinje: strek 0–0.4 s, deretter linjer etter lesetid
-    starts, t = [], 0.45
+    # Tidslinje: strek 0–0.25 s, deretter linjer etter lesetid
+    starts, t = [], 0.25
     for i, (_, _, words) in enumerate(layers):
         starts.append(t)
-        t += max(0.9, 0.32 * words) if i < len(layers) - 1 else 0
-    total = starts[-1] + FADE + 2.8
+        t += max(0.45, 0.19 * words) if i < len(layers) - 1 else 0
+    total = starts[-1] + FADE + 2.4
     nframes = int(total * FPS)
 
     path = os.path.join(out, p["id"] + ".mp4")
@@ -93,7 +93,7 @@ def render(p, out):
             done += 1
         frame = static.copy()
         # aksentstrek vokser inn
-        bw = int(110 * min(1.0, tt / 0.4))
+        bw = int(110 * min(1.0, tt / 0.25))
         if bw > 0:
             ImageDraw.Draw(frame).rectangle([MARGIN, bar_y, MARGIN + bw, bar_y + 14], fill=ac)
         # linje som er på vei inn
